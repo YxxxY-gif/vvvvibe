@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" class="no-js">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Infinite Scroll Gallery with Page Transitions using GSAP</title>
+  <link rel="stylesheet" href="https://use.typekit.net/hrf4hvy.css">
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="https://tympanus.net/favicon/favicon.svg" />
+  <link rel="shortcut icon" href="https://tympanus.net/favicon/favicon.ico" />
+  <script>document.documentElement.className = 'js';</script>
+</head>
+
+<body class="loading">
+  <main>
+    <header class="frame">
+      <h1 class="frame__title">Infinite Scroll Gallery with Page Transitions using GSAP</h1>
+      <nav class="frame__links">
+        <a href="https://tympanus.net/codrops/?p=118084">Tutorial</a>
+        <a href="https://tympanus.net/codrops/hub/">All demos</a>
+        <a href="https://github.com/surya-aditya/codrops-infinite-scroll-and-content-transition">GitHub</a>
+      </nav>
+      <nav class="frame__tags">
+        <a href="https://tympanus.net/codrops/hub/tag/scroll/">#scroll</a>
+        <a href="https://tympanus.net/codrops/hub/tag/gsap/">#gsap</a>
+        <a href="https://tympanus.net/codrops/hub/tag/page-transition/">#page-transition</a>
+        <a href="https://tympanus.net/codrops/hub/tag/infinite/">#infinite</a>
+      </nav>
+    </header>
+    <div class="gallery">
+      <figure class="gallery__slide gallery__slide--fit" style="--stagger: -24vw; --img-w: 36vw;">
+        <div class="gallery__img-wrapper">
+          <img
+               class="gallery__img asset-1"
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+               alt="Some image"
+               loading="eager" />
+        </div>
+        <figcaption>个人简介</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--fit" style="--stagger: 26vw; --img-w: 28vw;">
+        <div class="gallery__img-wrapper">
+          <img
+               class="gallery__img asset-2"
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+               alt="Some image"
+               loading="eager" />
+        </div>
+        <figcaption>专业证书（四级）</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--fit" style="--stagger: -25vw; --img-w: 38vw;">
+        <div class="gallery__img-wrapper">
+          <img
+               class="gallery__img asset-3"
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+               alt="Some image"
+               loading="eager" />
+        </div>
+        <figcaption>专业证书（六级）</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--fit" style="--stagger: 25vw; --img-w: 32vw;">
+        <div class="gallery__img-wrapper">
+          <img
+               class="gallery__img asset-4"
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+               alt="Some image"
+               loading="eager" />
+        </div>
+        <figcaption>专业证书（计算机二级）</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video gallery__slide--portrait" style="--stagger: -32vw; --img-w: 30vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-5"
+               data-video="video-koubo"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>口播</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video gallery__slide--portrait" style="--stagger: 32vw; --img-w: 30vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-6"
+               data-video="video-xinxiliu"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>信息流</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--fit" style="--stagger: -22vw; --img-w: 30vw;">
+        <div class="gallery__img-wrapper">
+          <img
+               class="gallery__img asset-9"
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+               alt="Some image"
+               loading="eager" />
+        </div>
+        <figcaption>我们的账号</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video" style="--stagger: 22vw; --img-w: 46vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-10"
+               data-video="video-shilaimu"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>史莱姆</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video" style="--stagger: -26vw; --img-w: 46vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-11"
+               data-video="video-huafang-1"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>花房（上）</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video" style="--stagger: 26vw; --img-w: 44vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-12"
+               data-video="video-huafang-2"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>花房（下）</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video" style="--stagger: -25vw; --img-w: 46vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-13"
+               data-video="video-jianpan"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>键盘</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video" style="--stagger: 24vw; --img-w: 44vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-15"
+               data-video="video-caicai"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>猜猜里面是什么</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--video" style="--stagger: -23vw; --img-w: 46vw;">
+        <div class="gallery__img-wrapper">
+          <video
+               class="gallery__img gallery__video asset-16"
+               data-video="video-chongfan"
+               muted
+               loop
+               playsinline
+               preload="none"></video>
+          <span class="gallery__video-badge">VIDEO</span>
+        </div>
+        <figcaption>重返假期</figcaption>
+      </figure>
+
+      <figure class="gallery__slide gallery__slide--fit" style="--stagger: 22vw; --img-w: 40vw;">
+        <div class="gallery__img-wrapper">
+          <img
+               class="gallery__img asset-17"
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+               alt="Some image"
+               loading="eager" />
+        </div>
+        <figcaption>联系我</figcaption>
+      </figure>
+    <div class="content">
+      <div class="content-wrapper">
+        <figure class="content__preview-img">
+          <img alt="" />
+          <video class="content__preview-video" muted loop playsinline preload="metadata"></video>
+        </figure>
+        <div class="content__group-list">
+          <button class="content__back" type="button">&larr; back [ESC]</button>
+          <div class="content__group" data-index="0">
+            <div class="content__title">个人简介</div>
+            <div class="content__description">
+              我对AI有着浓厚兴趣，擅长视频剪辑，喜欢在作品中表达自己的想法与态度。面对新鲜事物愿意积极尝试，不断试错。平时对待学业和工作都认真负责，努力达到最完美的结果。这里是我的专业证明和作品展览，感谢您的观看。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="1">
+            <div class="content__title">大学生英语四级</div>
+            <div class="content__description"></div>
+          </div>
+
+          <div class="content__group" data-index="2">
+            <div class="content__title">大学生英语六级</div>
+            <div class="content__description"></div>
+          </div>
+
+          <div class="content__group" data-index="3">
+            <div class="content__title">计算机二级</div>
+            <div class="content__description"></div>
+          </div>
+
+          <div class="content__group" data-index="4">
+            <div class="content__title">医美口播</div>
+            <div class="content__rating" data-tier="NPC" data-stars="2">
+              <span class="content__rating-tier">NPC</span>
+              <span class="content__rating-stars" aria-label="2 星，满分 5 星">★★☆☆☆</span>
+              <span class="content__rating-note">仿剪模板交付，结构完整、字幕清楚；黑边竖框构图，原创发挥空间有限</span>
+            </div>
+            <div class="content__description">
+              负责医美口播视频的后期仿剪与成片制作。参考既有模板的结构和风格，结合口播内容完成素材筛选、粗剪精剪、节奏调整、字幕包装及成片输出；项目素材由上家公司提供。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="5">
+            <div class="content__title">视频信息流</div>
+            <div class="content__rating" data-tier="NPC" data-stars="2">
+              <span class="content__rating-tier">NPC</span>
+              <span class="content__rating-stars" aria-label="2 星，满分 5 星">★★☆☆☆</span>
+              <span class="content__rating-note">卖点字幕密集、卡点紧凑；外采素材为主，原创度有限</span>
+            </div>
+            <div class="content__description">
+              独立负责信息流视频的剪辑制作全流程，基于从小红书采购的素材，完成内容梳理、镜头取舍、粗剪精剪、节奏设计、字幕包装及最终成片输出。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="6">
+            <div class="content__title">我们的账号</div>
+            <div class="content__description">
+              参与账号内容运营期间，账号积累了 87 名粉丝，累计获赞 1516 次，最高单条视频获得 240 个点赞，平均播放量在 1000 左右。过程中会根据作品表现不断调整选题、节奏和包装。现在账号作品已经设为私密，没法直接点开查看，相关运营数据可根据后台记录说明。AI生成类视频均使用Gemini生成，即梦与豆包辅助工作。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="7">
+            <div class="content__title">史莱姆</div>
+            <div class="content__rating" data-tier="顶级" data-stars="4">
+              <span class="content__rating-tier">顶级</span>
+              <span class="content__rating-stars" aria-label="4 星，满分 5 星">★★★★☆</span>
+              <span class="content__rating-note">材质与色彩变化丰富，触感表现好；叙事与信息增量偏少</span>
+            </div>
+            <div class="content__description">
+              负责 AI 视频项目的前期策划与后期制作，主导选题及视频主题构思，完成提示词撰写、生成结果迭代与修改；根据视频反馈调整内容，并负责素材整理、打包及剪辑成片。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="8">
+            <div class="content__title">花房（上）</div>
+            <div class="content__rating" data-tier="夯" data-stars="5">
+              <span class="content__rating-tier">夯</span>
+              <span class="content__rating-stars" aria-label="5 星，满分 5 星">★★★★★</span>
+              <span class="content__rating-note">光影与配色高度统一，五组花色完整，AI 画面质感最佳</span>
+            </div>
+            <div class="content__description">
+              负责 AI 视频提示词撰写与迭代：使用即梦生成并优化图片，再将图片与提示词交给 Gemini 生成视频，以到达稳定的生成效果；若效果不佳，则迭代修改提示词并重新生成。最后完成素材整理、打包与剪辑输出。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="9">
+            <div class="content__title">花房（下）</div>
+            <div class="content__rating" data-tier="顶级" data-stars="4">
+              <span class="content__rating-tier">顶级</span>
+              <span class="content__rating-stars" aria-label="4 星，满分 5 星">★★★★☆</span>
+              <span class="content__rating-note">承接上集并加入生日×花卉选题，主题清晰，画面复用略高</span>
+            </div>
+            <div class="content__description">
+              同花房（上）另外参与视频选题：将生日月份与专属花卉绑定起来，贴近年轻人喜好，自带互动、分享传播属性。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="10">
+            <div class="content__title">键盘</div>
+            <div class="content__rating" data-tier="顶级" data-stars="4">
+              <span class="content__rating-tier">顶级</span>
+              <span class="content__rating-stars" aria-label="4 星，满分 5 星">★★★★☆</span>
+              <span class="content__rating-note">步骤编号清楚，音画匹配到位，氛围与商业完成度高</span>
+            </div>
+            <div class="content__description">
+              在键盘 ASMR 视频的制作中，我参与了后期剪辑，配合整体氛围完成节奏调整、音画匹配和成片处理。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="11">
+            <div class="content__title">猜猜里面是什么</div>
+            <div class="content__rating" data-tier="夯" data-stars="5">
+              <span class="content__rating-tier">夯</span>
+              <span class="content__rating-stars" aria-label="5 星，满分 5 星">★★★★★</span>
+              <span class="content__rating-note">反差选题抓人，镜头干净利落，互动感全场最强</span>
+            </div>
+            <div class="content__description">
+              参与选题，敏锐捕捉网络热点，贴近年轻受众喜好。通过 “外表与内里不一致” 的反差设计制造惊喜感，在揭晓前引导观众参与猜测，增强视频的悬念与互动性。同时完成提示词撰写、生成结果迭代与修改；根据视频反馈调整内容。最后完成素材整理、打包与剪辑输出。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="12">
+            <div class="content__title">重返假期</div>
+            <div class="content__rating" data-tier="人上人" data-stars="3">
+              <span class="content__rating-tier">人上人</span>
+              <span class="content__rating-stars" aria-label="3 星，满分 5 星">★★★☆☆</span>
+              <span class="content__rating-note">笼中揭幕有戏剧张力，个别 AI 生成细节稳定性稍弱</span>
+            </div>
+            <div class="content__description">
+              参与选题，敏锐捕捉网络热点，贴近年轻受众喜好。同时负责 AI 视频提示词撰写与迭代。使用即梦生成并优化图片，再将图片与提示词交给 Gemini 生成视频，以到达稳定的生成效果；并参与后续修改。最后完成素材整理、打包与剪辑输出。
+            </div>
+          </div>
+
+          <div class="content__group" data-index="13">
+            <div class="content__title">联系我</div>
+            <div class="content__description">
+              手机号：15033872355<br>微信号：YxxY-Plz2cLose1<br>邮箱：15033872355@163.com
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="bundle.js"></script>
+</body>
+
+</html>
